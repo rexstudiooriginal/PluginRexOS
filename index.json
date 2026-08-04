@@ -1,14 +1,23 @@
 {
   "name": "PluginRexOS Store",
-  "version": "1.0",
+  "version": "1.1",
   "plugins": [
     {
       "name": "example",
+      "type": "custom",
       "version": "1.0.0",
-      "description": "Example plugin",
+      "description": "Example RexSmartOS custom plugin",
       "author": "RexStudioOriginal",
       "path": "plugins/example",
       "main": "plugin.sh"
+    },
+    {
+      "name": "python",
+      "type": "command",
+      "version": "1.0.0",
+      "description": "Install Python package from Termux repository",
+      "author": "RexSmartOS",
+      "package": "python"
     }
   ]
 }
