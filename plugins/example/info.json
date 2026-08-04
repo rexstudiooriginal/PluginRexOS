@@ -1,0 +1,8 @@
+{
+  "name": "example",
+  "version": "1.0.0",
+  "author": "RexStudioOriginal",
+  "description": "Example RexSmartOS plugin",
+  "main": "plugin.sh",
+  "type": "shell"
+}

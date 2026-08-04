@@ -1,0 +1,13 @@
+{
+  "name": "PluginRexOS Store",
+  "version": "1.0",
+  "plugins": [
+    {
+      "name": "example",
+      "version": "1.0.0",
+      "description": "Example plugin",
+      "author": "RexStudioOriginal",
+      "path": "plugins/example"
+    }
+  ]
+}
